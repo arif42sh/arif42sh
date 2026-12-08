@@ -134,19 +134,21 @@ A web-based platform designed to connect university alumni and current students.
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arif42sh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arif42sh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
+
 
 ---
 
 ## 🏆 Experience & Activities
 
-- 🏅 Secured **13th position among 134 teams** in a national-level hackathon.
+- 🏅 Secured **57th position among 134 teams** in a national-level hackathon.
 - 👨‍💻 Participated in an 8-hour university hackathon as Team Lead.
 - 🤖 Worked on an AI-integrated financial technology concept for an MFS sponsor challenge.
 - 🎯 Contributed to organizing BAUST CSE FEST 2026.
